@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuzhou Sun | Quantitative Trading</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navigation container">
+            <a class="logo" href="index.html">YS.</a>
+            <div class="nav-links">
+                <a href="index.html">About Me</a>
+                <a href="econ.html">Economics</a>
+                <a href="tool.html" aria-current="page">Quant Trading</a>
+                <button id="theme-button" type="button"
+                        aria-label="Switch to dark mode">☾</button>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="trading-section">
+            <figure class="quant-image">
+                <figure>
+                    <img src="pic/OIP%202x.jpg"
+                    srcset="pic/OIP%202x.jpg 1x, pic/OIP.jpg 2x"
+                    width="600"
+                    height="400"
+                    alt="Quantitative trading illustration">
+                    <figcaption>What Is a Quant Tool?</figcaption>
+                    <br>
+        Image source: <a href="https://www.bing.com/images/search?q=quant+tools&form=HDRSC2&first=1">Source</a>
+                </figure>
+
+            </figure>
+            <h1>Quantitative Trading Simulator<span class="accent">.</span></h1>
+            <p class="handwritten greeting">
+                A simple rule-based trading strategy.
+            </p>
+            <p>
+                This simulator demonstrates how mathematical rules
+                can be applied to financial markets. Enter an original
+                buy price and a current market price to generate
+                a trading signal based on the percentage change.
+            </p>
+            <h2>Trading Rules</h2>
+            <ul>
+                <li>SELL: The price decreases by 20% or more.</li>
+                <li>SELL: The price increases by 30% or more.</li>
+                <li>BUY: The price increases between 10% and 20%, inclusive.</li>
+             <li>HOLD: All other situations.</li>
+            </ul>
+
+
+            <h2>Trading Simulator</h2>
+            <div class="trading-inputs">
+                <div>
+                    <label for="buy-price">Buy Price ($)</label>
+                    <input type="number"
+                           id="buy-price"
+                           placeholder="Enter buy price">
+                </div>
+                <div>
+                    <label for="sell-price">Current / Sell Price ($)</label>
+                    <input type="number"
+                           id="sell-price"
+                           min="0.01"
+                           step="0.01"
+                           placeholder="Enter current price">
+                </div>
+            </div>
+            <button id="calculate-button" type="button">
+                Calculate Trading Signal
+            </button>
+            <h2>Trading Result</h2>
+            <textarea id="result"
+                      aria-label="Trading result"
+                      rows="5"
+                      placeholder="Your trading result will appear here."
+                      readonly></textarea>
+            <p>
+                This simulator is for educational purposes only.
+                It does not execute real trades or guarantee
+                investment returns.
+            </p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content container">
+            <p>&copy; 2026 Yuzhou Sun</p>
+            <p>New York University / Economics</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="trading.js"></script>
+
+</body>
+
+</html>
